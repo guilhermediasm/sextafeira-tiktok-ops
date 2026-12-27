@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How It Works — SextaFeira TikTok Ops</title>
+  <meta name="description" content="Learn how SextaFeira TikTok Ops uses TikTok Login Kit and Content Posting API in four transparent creator-controlled steps.">
+  <link rel="icon" type="image/png" href="assets/app_icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary">
+      <a class="brand" href="index.html">
+        <img src="assets/app_icon.png" alt="SextaFeira TikTok Ops logo">
+        <span>SextaFeira TikTok Ops</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a class="active" href="how-it-works.html">How It Works</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="doc-card">
+      <h1>How It Works</h1>
+      <p class="meta">Desktop publishing workflow powered by TikTok Login Kit v2 and Content Posting API v2</p>
+
+      <div class="grid">
+        <article class="card">
+          <div class="step-num">1</div>
+          <h3>OAuth 2.0 PKCE Sign-In</h3>
+          <p>The creator authorizes their TikTok account in their browser using Login Kit v2 with PKCE (SHA-256). Tokens are stored locally on the user's computer.</p>
+        </article>
+        <article class="card">
+          <div class="step-num">2</div>
+          <h3>Creator Info &amp; Video Preview</h3>
+          <p>The studio queries live creator capabilities (avatar, nickname, allowed privacy levels, interaction limits, and max duration) and previews the local MP4 file.</p>
+        </article>
+        <article class="card">
+          <div class="step-num">3</div>
+          <h3>Manual Post Settings</h3>
+          <p>The creator edits the caption, explicitly picks a privacy option (no default pre-selected), configures Comment/Duet/Stitch toggles, and sets commercial or AI disclosures.</p>
+        </article>
+        <article class="card">
+          <div class="step-num">4</div>
+          <h3>Upload &amp; Status Tracking</h3>
+          <p>After acknowledging TikTok's Music Usage Confirmation (and Branded Content Policy when applicable), the app uploads chunks to TikTok and displays live processing status.</p>
+        </article>
+      </div>
+
+      <h2>Supported Publishing Modes</h2>
+      <ul>
+        <li><strong>Direct Post (<code>video.publish</code>):</strong> Sends the video directly to the connected TikTok profile using the creator's explicitly selected visibility level and disclosure settings.</li>
+        <li><strong>Draft / Inbox Upload (<code>video.upload</code>):</strong> Sends the rendered MP4 to the creator's TikTok mobile app inbox for final editing, sound selection, and publication inside TikTok.</li>
+      </ul>
+
+      <h2>Technical Standards</h2>
+      <ul>
+        <li>Validates vertical 9:16 video dimensions, H.264/HEVC video codec, AAC audio codec, and duration against the creator's <code>max_video_post_duration_sec</code>.</li>
+        <li>Uses chunked binary upload (<code>FILE_UPLOAD</code>) with exact byte-range headers directly to TikTok's pre-signed upload URLs.</li>
+        <li>Saves a local JSON receipt per upload so creators can audit published items and avoid accidental duplicates.</li>
+      </ul>
+
+      <h2>Support</h2>
+      <p>Questions about the integration or workflow can be sent to <a href="mailto:guilherme.gdm1@gmail.com">guilherme.gdm1@gmail.com</a>.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-wrap">
+      <span>&copy; 2026 SextaFeira TikTok Ops</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="mailto:guilherme.gdm1@gmail.com">guilherme.gdm1@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

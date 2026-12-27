@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — SextaFeira TikTok Ops</title>
+  <meta name="description" content="Privacy Policy detailing how SextaFeira TikTok Ops accesses, stores, and protects TikTok user data.">
+  <link rel="icon" type="image/png" href="assets/app_icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary">
+      <a class="brand" href="index.html">
+        <img src="assets/app_icon.png" alt="SextaFeira TikTok Ops logo">
+        <span>SextaFeira TikTok Ops</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="terms.html">Terms of Service</a>
+        <a class="active" href="privacy.html">Privacy Policy</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="doc-card">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective Date: December 27, 2026</p>
+
+      <h2>1. Overview</h2>
+      <p>
+        SextaFeira TikTok Ops ("the Application") respects your privacy. The Application runs locally on the creator's desktop
+        computer and accesses TikTok data solely with explicit user authorization through TikTok's official OAuth 2.0 APIs.
+      </p>
+
+      <h2>2. Information and Scopes We Access</h2>
+      <p>With your consent, the Application requests only the following TikTok OAuth scopes:</p>
+      <ul>
+        <li><strong><code>user.info.basic</code>:</strong> Used to read basic account identifiers (<code>open_id</code>, display name, username, and avatar URL) so the publishing screen clearly shows which TikTok account will receive a post.</li>
+        <li><strong><code>video.upload</code>:</strong> Used to upload user-selected MP4 videos to the creator's TikTok inbox as drafts for review and posting inside the TikTok mobile app.</li>
+        <li><strong><code>video.publish</code>:</strong> Used to submit user-approved videos, captions, privacy settings, interaction toggles, and disclosure flags directly to the connected TikTok account via Direct Post.</li>
+      </ul>
+
+      <h2>3. How Data Is Stored</h2>
+      <ul>
+        <li><strong>Local Storage Only:</strong> OAuth access tokens, refresh tokens, local upload receipts, and video files are stored directly on the user's own local computer.</li>
+        <li><strong>No External Database:</strong> The Application does not operate a cloud database that collects, copies, or stores your TikTok credentials, videos, or personal profile information.</li>
+        <li><strong>No Sale or Sharing:</strong> We do not sell, rent, trade, or share any TikTok user data with advertisers, data brokers, or third parties. Data is transmitted exclusively between the user's device and official TikTok API endpoints (<code>open.tiktokapis.com</code> / <code>www.tiktok.com</code>).</li>
+      </ul>
+
+      <h2>4. Data Retention and Deletion</h2>
+      <p>
+        Because tokens and upload receipts live only on your local machine, you can delete them at any time by removing
+        <code>token.json</code> and any local <code>*_tiktok_receipt.json</code> files. You can also revoke the Application's
+        access directly inside TikTok under <em>Settings and privacy &rarr; Security and permissions &rarr; Manage app permissions</em>.
+      </p>
+
+      <h2>5. Security</h2>
+      <p>
+        All authorization flows use HTTPS and OAuth 2.0 with Proof Key for Code Exchange (PKCE, SHA-256) to protect token exchange.
+      </p>
+
+      <h2>6. Children's Privacy</h2>
+      <p>
+        The Application is intended for creators eligible to hold a TikTok account under TikTok's Terms of Service and is not directed at children under 13.
+      </p>
+
+      <h2>7. Updates to This Policy</h2>
+      <p>
+        We may update this Privacy Policy periodically to reflect operational or legal requirements. Changes will be posted directly on this page with an updated effective date.
+      </p>
+
+      <h2>8. Contact Us</h2>
+      <p>
+        For privacy inquiries or data deletion questions, contact
+        <a href="mailto:guilherme.gdm1@gmail.com">guilherme.gdm1@gmail.com</a>.
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-wrap">
+      <span>&copy; 2026 SextaFeira TikTok Ops</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="mailto:guilherme.gdm1@gmail.com">guilherme.gdm1@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
